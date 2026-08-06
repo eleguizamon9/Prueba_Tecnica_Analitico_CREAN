@@ -1,0 +1,23 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# VS Code (personal)
+.vscode/
+
+# Datos intermedios pesados (los .db originales SÍ se versionan)
+02_Datos/procesado/*.parquet
+02_Datos/procesado/*.db

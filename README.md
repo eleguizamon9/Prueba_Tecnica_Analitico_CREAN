@@ -1,21 +1,29 @@
-# Prueba Técnica CREAN
+# Prueba Técnica CREAN — App de Inversiones
 
-Bienvenido.
+Solución analítica para identificar clientes con mayor propensión a adoptar la nueva
+App de inversiones de CREAN y estimar el monto potencial a invertir en 12 meses.
 
-La información de la prueba se encuentra organizada de la siguiente manera:
+## 🎯 Resumen ejecutivo
+_(pendiente)_
 
-- **01_Prueba**: descripción del caso y requerimientos.
-- **02_Datos**: fuentes de información necesarias para desarrollar la solución.
+## 📁 Estructura del repositorio
+| Carpeta | Contenido |
+|---|---|
+| `01_Prueba/` | Enunciado original de la prueba |
+| `02_Datos/` | Fuentes originales en SQLite (solo lectura) |
+| `03_Notebooks/` | Desarrollo analítico paso a paso |
+| `04_Src/` | Funciones reutilizables |
+| `05_Resultados/` | Gráficos, tablas y modelos generados |
+| `06_Tablero/` | Tablero interactivo (Streamlit) |
+| `07_Documentacion/` | Modelo conceptual, diagramas de proceso y supuestos |
 
-## Consideraciones sobre los datos
+## ⚙️ Cómo reproducir
+```bash
+python -m venv .venv
+source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter lab
+```
 
-- Cada conjunto de datos se entrega en un archivo **.zip** independiente.
-- Dentro de cada archivo comprimido encontrará una base de datos **SQLite (.db)** con la información correspondiente.
-- Cada base de datos contiene una única tabla con hasta **1 millón de registros**.
-- Puede utilizar cualquier herramienta compatible con SQLite para consultar la información, como **SQLiteStudio**, **DB Browser for SQLite**, **DBeaver**, **VS Code** o librerías de Python.
-
-## Entrega
-
-La solución deberá entregarse a través de un repositorio de GitHub, incluyendo tanto el código desarrollado como las instrucciones necesarias para su ejecución.
-
-¡Éxitos!
+## 📌 Supuestos principales
+_(pendiente)_
