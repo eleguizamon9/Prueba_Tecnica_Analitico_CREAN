@@ -1,0 +1,13 @@
+Escenario,Cobertura %,Clientes contactados,Adoptantes esperados,Tasa conversión %,Volumen (MM COP),Ticket medio (MM)
+Conservador,5,43011,138,0.32,1896.0,13.7
+Conservador,10,86022,254,0.3,2789.0,10.9
+Conservador,20,172044,418,0.24,3693.0,8.8
+Conservador,30,258066,492,0.19,4062.0,8.3
+Base,5,43011,346,0.81,4739.0,13.7
+Base,10,86022,636,0.74,6971.0,10.9
+Base,20,172044,1046,0.61,9233.0,8.8
+Base,30,258066,1230,0.48,10155.0,8.3
+Optimista,5,43011,554,1.29,7582.0,13.7
+Optimista,10,86022,1018,1.18,11154.0,10.9
+Optimista,20,172044,1674,0.97,14772.0,8.8
+Optimista,30,258066,1968,0.76,16248.0,8.3
